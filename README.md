@@ -1,8 +1,8 @@
 # Color Blast - Mobile Game
 
-Production-ready mobile puzzle game built with Kivy for Android/Google Play Store. Match colored blocks, score points, and progress through levels. Offline playable, lightweight, and fully documented.
+Mobile puzzle game built with Kivy for Android. Match colored blocks, score points, and progress through levels. Offline playable, lightweight, and fully documented. Not published on Google Play Store yet.
 
-A vibrant, colorful puzzle game available on Google Play Store.
+A vibrant, colorful puzzle game. Runs on desktop now; the Android build is made with Buildozer and is not published yet.
 
 ## Game Features
 
@@ -91,24 +91,24 @@ buildozer android release
 ├── buildozer.spec            # Android build configuration
 ├── requirements.txt          # Python dependencies
 ├── README.md                 # This file
-├── PRIVACY_POLICY.md         # Privacy policy (Play Store)
-├── TERMS_OF_SERVICE.md       # Terms of service (Play Store)
+├── PRIVACY_POLICY.md         # Privacy policy (for a future store listing)
+├── TERMS_OF_SERVICE.md       # Terms of service (for a future store listing)
 └── data/
     ├── icon.png              # App icon (512x512)
     ├── presplash.png         # Splash screen
     └── screenshots/          # Play Store screenshots
 ```
 
-## Play Store Submission
+## Google Play submission (not yet submitted)
 
-### Checklist Before Submission
+### Checklist before submission
 
 - [x] App icons created (512x512 PNG)
 - [x] Privacy policy included
 - [x] Terms of service included
-- [x] Game tested on multiple devices
+- [ ] Game tested on multiple devices
 - [x] Buildozer configuration updated
-- [x] APK generated and tested
+- [ ] APK generated and tested
 
 ### Required Assets
 
@@ -198,12 +198,12 @@ buildozer android release
 
 ## License
 
-© 2026 Color Blast. All rights reserved.
+MIT License — see LICENSE. Copyright (c) 2026 Bassam Zafar.
 
 ## Support
 
-For bug reports or feature requests, contact: support@colorblast.com
+For bug reports or feature requests, contact: bassamzafar802@gmail.com
 
 ---
 
-**Ready to publish?** Follow the checklist and upload your APK to Google Play Console!
+**Not published yet.** To publish, finish the checklist above, build the APK, then upload it in Google Play Console.
