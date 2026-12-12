@@ -1,4 +1,6 @@
-# Building & Publishing Color Blast APK
+# Building Color Blast for Android (Future Submission Steps)
+
+Status: portfolio/prototype Kivy game. Not published on Google Play Store. Android build and submission are not verified; complete the checklist in this repo before any submission.
 
 ## 📋 Prerequisites
 
@@ -65,7 +67,7 @@ buildozer android debug
 
 Output location: `bin/colorblast-1.0.0-debug.apk`
 
-### Step 4: Build Release APK (Play Store)
+### Step 4: Build Release APK/AAB (For a Possible Future Submission)
 ```bash
 buildozer android release
 ```
@@ -148,7 +150,9 @@ buildozer android debug
 
 ---
 
-## 🚀 Uploading to Google Play Store
+## 🚀 Future: Uploading to Google Play Store (Not Yet Done)
+
+Only do this after a verified build, device testing, and the full checklist.
 
 ### Step 1: Create Developer Account
 - Visit: https://play.google.com/console
@@ -215,7 +219,7 @@ android.permissions = VIBRATE
 # Current (recommended):
 android.api = 31
 
-# Newer APIs for Play Store compliance:
+# Check current Play Store target-API requirements before any submission; e.g.:
 android.api = 33  # Android 13
 android.api = 34  # Android 14
 ```
@@ -224,7 +228,7 @@ android.api = 34  # Android 14
 
 ## 📱 Testing Checklist
 
-Before submitting to Play Store, test:
+Before any future Play Store submission, test:
 
 - [ ] Game starts without crashes
 - [ ] All buttons work (Match, Clear)
@@ -239,7 +243,7 @@ Before submitting to Play Store, test:
 
 ## 🔐 Release Build Security
 
-For production release APK:
+For a release APK/AAB:
 
 ### Generate Signing Key
 ```bash
@@ -293,7 +297,7 @@ version = 1.0.0  → 1.1.0  (new features)
 version = 1.0.0  → 2.0.0  (major overhaul)
 ```
 
-Then rebuild and upload new APK to Play Store.
+Then rebuild, re-test, and (for a published app) upload the new build.
 
 ---
 
@@ -313,15 +317,16 @@ See troubleshooting section in this file or check:
 
 ---
 
-## ✅ Ready to Ship!
+## 📌 Current Status
 
-Your Color Blast game is production-ready:
-- ✓ Code is complete and tested
-- ✓ Assets are generated
-- ✓ Build configuration is ready
-- ✓ Legal documents are included
+Color Blast is a portfolio/prototype game, not published:
+- ✓ Prototype code and assets are included
+- ✓ Build configuration is present
+- ✓ Draft legal documents are included (compliance not verified)
+- ☐ Android build verified and tested on a device
+- ☐ Submission checklist completed
 
-**Next step:** Build and test the APK, then publish!
+**Next step:** Build and test the APK/AAB on a device before considering any submission.
 
 ---
 

@@ -1,6 +1,6 @@
-# 🎮 Color Blast - Complete Mobile Game Project
+# 🎮 Color Blast - Mobile Game Prototype
 
-Welcome! Your production-ready mobile game is complete and ready for Google Play Store submission.
+Status: portfolio/prototype Kivy game. Not published on Google Play Store. Android build and submission are not verified; complete the checklist in this repo before any submission.
 
 ---
 
@@ -8,14 +8,14 @@ Welcome! Your production-ready mobile game is complete and ready for Google Play
 
 ### 🚀 Getting Started (Start Here!)
 1. **[PROJECT_SUMMARY.md](PROJECT_SUMMARY.md)** - Overview of what's included
-2. **[QUICKSTART.md](QUICKSTART.md)** - Step-by-step guide to test and publish
+2. **[QUICKSTART.md](QUICKSTART.md)** - Test steps and future publishing checklist
 
 ### 🔧 Technical Documentation
 3. **[README.md](README.md)** - Full technical documentation
 4. **[BUILD_INSTRUCTIONS.md](BUILD_INSTRUCTIONS.md)** - How to build APK for Android
 5. **[data/ASSETS_GUIDE.md](data/ASSETS_GUIDE.md)** - How to customize game assets
 
-### ⚖️ Legal Documents (For Play Store)
+### ⚖️ Legal Document Drafts (For a Future Listing)
 6. **[PRIVACY_POLICY.md](PRIVACY_POLICY.md)** - Privacy policy
 7. **[TERMS_OF_SERVICE.md](TERMS_OF_SERVICE.md)** - Terms of service
 
@@ -34,24 +34,24 @@ Launches the game on your desktop to test it.
 pip install buildozer cython
 buildozer android debug
 ```
-Creates an APK file ready for Android devices.
+Intended to create an APK for testing; Android build not verified yet.
 
-### Publish to Play Store
-Follow the complete guide in [QUICKSTART.md](QUICKSTART.md)
+### Future Play Store Submission (Not Yet Done)
+Only after the checklist is complete, follow [QUICKSTART.md](QUICKSTART.md)
 
 ---
 
 ## 📦 What You Have
 
 ### Game Files
-- **main.py** - Complete game application (600+ lines)
+- **main.py** - Prototype game application (218 lines)
 - **buildozer.spec** - Android APK build configuration
 - **requirements.txt** - Python dependencies
 - **create_assets.py** - Generate game assets
 
 ### Documentation
 - **README.md** - Technical reference
-- **QUICKSTART.md** - Publishing guide
+- **QUICKSTART.md** - Future publishing checklist
 - **BUILD_INSTRUCTIONS.md** - Build process
 - **PROJECT_SUMMARY.md** - Project overview
 
@@ -61,8 +61,8 @@ Follow the complete guide in [QUICKSTART.md](QUICKSTART.md)
 - **data/ASSETS_GUIDE.md** - Custom asset creation
 
 ### Legal
-- **PRIVACY_POLICY.md** - Privacy policy (required)
-- **TERMS_OF_SERVICE.md** - Terms of service (required)
+- **PRIVACY_POLICY.md** - Draft privacy policy for a future listing
+- **TERMS_OF_SERVICE.md** - Draft terms of service for a future listing
 - **.github/copilot-instructions.md** - Project setup guide
 
 ---
@@ -77,8 +77,8 @@ Follow the complete guide in [QUICKSTART.md](QUICKSTART.md)
 
 **Technical:**
 - ✅ Offline playable (no internet)
-- ✅ Lightweight (~5MB APK)
-- ✅ Android 5.0+ compatible
+- APK size not verified (no verified Android build yet)
+- Targets Android 5.0+ in buildozer.spec (device testing not verified)
 - ✅ No ads, no tracking
 - ✅ Open source code
 
@@ -95,7 +95,7 @@ Color Blast/
 │
 ├── 📚 Documentation
 │   ├── README.md                  ← Technical docs
-│   ├── QUICKSTART.md             ← Publishing guide
+│   ├── QUICKSTART.md             ← Future publishing checklist
 │   ├── BUILD_INSTRUCTIONS.md     ← Build guide
 │   └── PROJECT_SUMMARY.md        ← Project overview
 │
@@ -128,23 +128,22 @@ buildozer android debug
 ```
 Creates an APK that can be installed on any Android device for testing.
 
-### 3️⃣ Publish to Play Store
-Follow [QUICKSTART.md](QUICKSTART.md) for complete publishing instructions.
+### 3️⃣ Future Play Store Submission (Not Yet Done)
+Follow [QUICKSTART.md](QUICKSTART.md) only after the checklist below is complete.
 
 ---
 
-## ✨ Production-Ready Features
+## ✨ What Is Included (Prototype)
 
-This project includes everything needed for Play Store:
+Included so far; submission items remain outstanding:
 
-✅ **Professional Code** - Clean, well-organized Python code  
-✅ **Build Ready** - buildozer.spec fully configured  
-✅ **Legal Compliant** - Privacy policy and terms included  
+✅ **Game Code** - Prototype Kivy game in main.py
+✅ **Build Configuration** - buildozer.spec present (Android build not verified)
+✅ **Draft Legal Documents** - Privacy policy and terms drafts included (compliance not verified)
 ✅ **Assets Included** - Icon and splash screen generated  
-✅ **Documentation** - Complete guides for every step  
-✅ **Quality** - No crashes, bugs, or security issues  
-✅ **Performance** - Optimized for mobile devices  
-✅ **User-Friendly** - Simple, intuitive gameplay  
+✅ **Documentation** - Guides included, including future build/submission steps
+☐ **Device Testing** - Not verified on Android devices yet
+☐ **Store Submission** - Not published; checklist below remains before any submission
 
 ---
 
@@ -162,10 +161,10 @@ This project includes everything needed for Play Store:
 2. Run: `buildozer android debug`
 3. Test on Android device
 
-### Ready to Publish?
-1. Read: [QUICKSTART.md](QUICKSTART.md) (15 min)
-2. Create Google Play account
-3. Upload APK and submit for review
+### Considering Publishing in Future?
+1. Complete the checklist below first (build, device testing, assets, legal review)
+2. Read: [QUICKSTART.md](QUICKSTART.md)
+3. Only then create a Google Play account and submit for review
 
 ### Need Technical Details?
 1. Read: [README.md](README.md) (20 min)
@@ -188,7 +187,7 @@ Read: [PROJECT_SUMMARY.md](PROJECT_SUMMARY.md)
 ### Step 3: Decide Your Next Step
 - **Keep testing?** Continue playing the game
 - **Build APK?** Read [BUILD_INSTRUCTIONS.md](BUILD_INSTRUCTIONS.md)
-- **Ready to publish?** Read [QUICKSTART.md](QUICKSTART.md)
+- **Considering a future submission?** Complete the checklist, then read [QUICKSTART.md](QUICKSTART.md)
 
 ---
 
@@ -196,7 +195,7 @@ Read: [PROJECT_SUMMARY.md](PROJECT_SUMMARY.md)
 
 1. **Test thoroughly** - Play the game and find any issues
 2. **Customize assets** - Replace icon/splash with your own designs
-3. **Add screenshots** - Take 3-5 gameplay screenshots for Play Store
+3. **Add screenshots** - Take 3-5 gameplay screenshots for a future store listing
 4. **Set correct prices** - Decide if free, paid, or premium
 5. **Plan marketing** - Think about how you'll promote the game
 
@@ -210,13 +209,13 @@ This game:
 - ✓ Requests minimal permissions
 - ✓ Has no tracking or analytics
 - ✓ Doesn't collect personal information
-- ✓ Is fully compliant with Play Store policies
+- Play Store policy compliance has not been verified; review before any submission
 
 ---
 
 ## 🎯 Success Checklist
 
-Before publishing to Play Store:
+Before any future Play Store submission (not yet done):
 
 ### Code
 - [ ] Game runs without crashes
@@ -236,13 +235,13 @@ Before publishing to Play Store:
 - [ ] README updated if customized
 - [ ] Version number set correctly
 
-### Play Store
+### Future Play Store Submission
 - [ ] Google Play account created
 - [ ] Developer fee paid ($25)
 - [ ] App listing created
 - [ ] All required fields filled
 - [ ] APK uploaded and tested
-- [ ] Ready for submission!
+- [ ] Final submission check completed
 
 ---
 
@@ -251,7 +250,7 @@ Before publishing to Play Store:
 ### Documentation
 - See [README.md](README.md) for technical questions
 - See [BUILD_INSTRUCTIONS.md](BUILD_INSTRUCTIONS.md) for build issues
-- See [QUICKSTART.md](QUICKSTART.md) for publishing steps
+- See [QUICKSTART.md](QUICKSTART.md) for future publishing steps
 
 ### Resources
 - Kivy: https://kivy.org
@@ -261,20 +260,20 @@ Before publishing to Play Store:
 
 ---
 
-## 🎉 You're Ready!
+## 📌 Current Status
 
-Your game is **production-ready** and includes:
-- ✅ Professional game code
-- ✅ Complete documentation
-- ✅ Legal compliance documents
-- ✅ Build configuration
+This portfolio/prototype game is **not published** and includes:
+- ✅ Prototype game code
+- ✅ Documentation
+- ✅ Draft legal documents (compliance not verified)
+- ✅ Build configuration (Android build not verified)
 - ✅ Generated assets
-- ✅ Publishing guides
+- ✅ Future publishing checklist
 
-**Choose your next step above and let's ship this game!** 🚀
+**Next step: verify an Android build and test on a device before considering submission.**
 
 ---
 
-*Color Blast v1.0.0 - Your Mobile Game, Ready for Play Store*
+*Color Blast v1.0.0 - Portfolio/prototype Kivy game, not published*
 
 **Last Updated:** January 17, 2026

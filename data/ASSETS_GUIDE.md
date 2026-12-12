@@ -16,7 +16,7 @@ This file explains how to create the required assets for Color Blast.
 - **Description**: Splash screen shown on app launch
 - **Content**: App logo/name with game aesthetic
 
-### 3. Play Store Screenshots
+### 3. Screenshots for a Future Store Listing
 - **Size**: 1080x1920 or 1440x2560 pixels
 - **Format**: PNG
 - **Quantity**: 2-8 images
@@ -54,7 +54,7 @@ Use these colors to match the game theme:
 - Orange: #FF9933
 - Purple: #FF33FF
 
-## Minimum Setup for Play Store
+## Minimum Assets for a Future Play Store Listing
 
 1. App Icon (512x512)
 2. Presplash (720x1280)
@@ -103,7 +103,7 @@ data/
 2. Save them to the `data/` folder
 3. Run `buildozer android debug` to create APK
 4. Test on Android device
-5. Upload assets to Google Play Console
+5. Only after build/device testing and the submission checklist, upload assets to Google Play Console
 
 ## Support
 

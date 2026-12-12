@@ -1,8 +1,8 @@
 # Color Blast - Quick Start Guide
 
-## 🎮 Game is Ready!
+## 🎮 Current Status
 
-Your production-ready mobile game **Color Blast** is now complete and ready for Google Play Store submission.
+Status: portfolio/prototype Kivy game. Not published on Google Play Store. Android build and submission are not verified; complete the checklist in this repo before any submission.
 
 ---
 
@@ -21,7 +21,7 @@ pip install buildozer cython
 # Build APK (debug version)
 buildozer android debug
 
-# Build APK (release version for Play Store)
+# Build APK/AAB (release version, for a possible future submission; not verified)
 buildozer android release
 ```
 
@@ -32,13 +32,13 @@ python create_assets.py
 
 ---
 
-## 📋 Checklist Before Play Store Submission
+## 📋 Checklist Before Any Future Play Store Submission (Not Yet Submitted)
 
 ### Code & Testing
-- [x] Game code implemented and tested
-- [x] APK builds without errors
-- [x] Game plays smoothly on Android devices
-- [x] No crashes or major bugs
+- [x] Game code implemented (prototype)
+- [ ] APK/AAB builds without errors (not verified)
+- [ ] Game tested on Android devices
+- [ ] Crash/bug check on device completed
 
 ### Assets (Located in `data/` folder)
 - [x] App Icon (512x512 PNG) - **icon.png**
@@ -47,8 +47,8 @@ python create_assets.py
 - [ ] Promo graphic (1024x500) - Optional
 
 ### Legal Documents
-- [x] Privacy Policy - **PRIVACY_POLICY.md**
-- [x] Terms of Service - **TERMS_OF_SERVICE.md**
+- [x] Draft Privacy Policy - **PRIVACY_POLICY.md** (review before submission)
+- [x] Draft Terms of Service - **TERMS_OF_SERVICE.md** (review before submission)
 
 ### Configuration
 - [x] buildozer.spec configured
@@ -68,7 +68,7 @@ python create_assets.py
 
 ```
 Color Blast Game Project
-├── main.py                 # Game application (ready to run)
+├── main.py                 # Prototype game application
 ├── buildozer.spec         # Android build configuration
 ├── requirements.txt       # Python dependencies
 ├── create_assets.py       # Asset generator script
@@ -85,7 +85,7 @@ Color Blast Game Project
 
 ---
 
-## 🚀 Next Steps to Publish
+## 🚀 Future Steps If Publishing (Not Yet Done)
 
 ### Step 1: Test on Desktop
 ```bash
@@ -110,12 +110,12 @@ If you want custom icon/splash instead of generated ones:
 buildozer android release
 ```
 
-### Step 5: Create Google Play Account
+### Step 5: Create Google Play Account (Future Step)
 - Visit: play.google.com/console
 - Pay $25 one-time developer fee
 - Create new application
 
-### Step 6: Submit to Play Store
+### Step 6: Submit to Play Store (Future Step, After Checklist)
 1. Create app listing
 2. Upload APK
 3. Add screenshots and description
@@ -135,15 +135,15 @@ buildozer android release
 
 🎨 **Design**
 - Clean, colorful UI
-- Mobile-optimized interface
+- Mobile-style interface (device testing not verified)
 - Smooth gameplay
 - No ads or in-app purchases (free to play)
 
 📱 **Compatibility**
-- Android 5.0+ (API 21+)
+- Targets Android 5.0+ (API 21+) in buildozer.spec; not device-verified
 - Works offline (no internet required)
-- Lightweight (~5MB APK)
-- Optimized for all screen sizes
+- APK size not verified (no verified Android build yet)
+- Screen-size behaviour not verified on devices
 
 ---
 
@@ -180,17 +180,17 @@ Edit main.py lines 46-52 (color definitions)
 
 ---
 
-## 🎉 You're All Set!
+## 📌 Current Status
 
-Your game is **production-ready** and includes:
-✅ Professional game code
-✅ Play Store legal documents
-✅ Build configuration
+This portfolio/prototype game is **not published** and includes:
+✅ Prototype game code
+✅ Draft legal documents for a future listing (compliance not verified)
+✅ Build configuration (Android build not verified)
 ✅ Generated assets
-✅ Complete documentation
+✅ Documentation and a future submission checklist
 
-**Ready to ship? Start with Step 1 above!**
+**Start with Step 1 above; complete the checklist before considering submission.**
 
 ---
 
-*Color Blast v1.0.0 - Created for Google Play Store*
+*Color Blast v1.0.0 - Portfolio/prototype Kivy game, not published*

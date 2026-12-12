@@ -2,7 +2,7 @@
 
 Mobile puzzle game built with Kivy for Android. Match colored blocks, score points, and progress through levels. Offline playable, lightweight, and fully documented. Not published on Google Play Store yet.
 
-A vibrant, colorful puzzle game. Runs on desktop now; the Android build is made with Buildozer and is not published yet.
+A vibrant, colorful puzzle game. Runs on desktop; Android packaging is configured with Buildozer but the build is not verified, and it is not published.
 
 ## Game Features
 
@@ -73,10 +73,10 @@ python main.py
 buildozer android debug
 ```
 
-This creates an APK file in the `bin/` directory that can be:
-1. Installed on Android devices
-2. Uploaded to Google Play Store
-3. Shared directly with testers
+If the build succeeds, this would create an APK file in the `bin/` directory that could be:
+1. Installed on Android devices for testing
+2. Shared directly with testers
+3. Considered for Google Play submission only after the checklist below (not yet done; Android build not verified)
 
 #### For Release Build
 ```bash
@@ -96,7 +96,7 @@ buildozer android release
 └── data/
     ├── icon.png              # App icon (512x512)
     ├── presplash.png         # Splash screen
-    └── screenshots/          # Play Store screenshots
+    └── screenshots/          # Screenshots for a future store listing
 ```
 
 ## Google Play submission (not yet submitted)
@@ -169,7 +169,7 @@ buildozer android release
 
 ## Performance Optimization
 
-- Lightweight codebase (~500 lines)
+- Lightweight codebase (main.py: 218 lines)
 - Minimal memory footprint
 - Optimized for devices with 512MB+ RAM
 - Supports devices from Android 5.0+

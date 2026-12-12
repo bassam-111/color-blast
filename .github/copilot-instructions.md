@@ -1,6 +1,6 @@
 # Color Blast - Mobile Game Project Setup
 
-This is a production-ready mobile game built with Kivy and ready for Google Play Store submission.
+Status: portfolio/prototype Kivy game. Not published on Google Play Store. Android build and submission are not verified; complete the checklist in this repo before any submission.
 
 ## Project Overview
 
@@ -9,7 +9,7 @@ This is a production-ready mobile game built with Kivy and ready for Google Play
 - 6 vibrant colors
 - Score tracking and level progression
 - Offline playable (no internet required)
-- Optimized for Android devices
+- Designed for Android form factor (device testing not verified)
 
 ## Setup Progress Checklist
 
@@ -17,9 +17,9 @@ This is a production-ready mobile game built with Kivy and ready for Google Play
 - [x] Game code implemented (main.py)
 - [x] Android build configuration (buildozer.spec)
 - [x] Python dependencies specified (requirements.txt)
-- [x] Play Store metadata (privacy policy, terms of service)
+- [x] Draft store metadata documents (privacy policy, terms of service; compliance not verified)
 - [x] Documentation (README.md)
-- [x] Ready for APK compilation
+- [ ] APK compilation verified
 
 ## How to Build for Android
 
@@ -39,10 +39,10 @@ python main.py
 buildozer android debug
 ```
 
-The APK will be generated in the `bin/` directory and is ready to:
+If the build succeeds, the APK would be generated in the `bin/` directory. This has not been verified yet. Next would be:
 - Test on Android devices
-- Upload to Google Play Console
-- Distribute to testers
+- Complete the submission checklist below
+- Only then consider uploading to Google Play Console
 
 ## File Structure
 
@@ -52,15 +52,15 @@ The APK will be generated in the `bin/` directory and is ready to:
 ├── buildozer.spec          ← Android build config
 ├── requirements.txt        ← Python dependencies
 ├── README.md               ← Full documentation
-├── PRIVACY_POLICY.md       ← Required for Play Store
-├── TERMS_OF_SERVICE.md     ← Required for Play Store
+├── PRIVACY_POLICY.md       ← Draft for a future store listing
+├── TERMS_OF_SERVICE.md     ← Draft for a future store listing
 └── .github/
     └── copilot-instructions.md ← This file
 ```
 
-## Play Store Submission Checklist
+## Future Play Store Submission Checklist (Not Yet Submitted)
 
-Before uploading to Google Play Store:
+Before any future upload to Google Play Store:
 
 1. **Create Assets** (place in `data/` folder):
    - `icon.png` (512x512) - App icon
@@ -109,14 +109,14 @@ Before uploading to Google Play Store:
 2. Configure package domain in buildozer.spec
 3. Build and test APK on Android device
 4. Create Google Play Developer account
-5. Submit app to Play Store
+5. Only after the checklist above, consider submitting to Play Store
 
 ## Notes
 
-- This is a fully functional, production-ready game
-- All required legal documents are included
-- Optimized for mobile gameplay
-- No external internet connection required
-- Lightweight (~5MB APK size)
+- This is a portfolio/prototype Kivy game, not published
+- Draft legal documents are included; compliance is not verified
+- Android build and device testing are not verified
+- No external internet connection required by the prototype design
+- APK size is not verified
 
 For detailed instructions, see README.md
