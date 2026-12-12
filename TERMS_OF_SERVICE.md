@@ -1,5 +1,7 @@
 # Terms of Service for Color Blast
 
+> Status: portfolio/prototype game, not published on Google Play Store. These terms are a draft for a possible future release.
+
 ## Last Updated: January 17, 2026
 
 ### 1. Agreement to Terms
@@ -10,14 +12,13 @@ We grant you a personal, limited, non-exclusive, non-transferable license to use
 
 ### 3. Restrictions
 You agree not to:
-- Modify, reverse engineer, or decompile the app
 - Remove any proprietary notices or labels
-- Use the app for any unlawful purpose
+- Use the app for any unlawful purpose (the source in this repo is MIT-licensed — see LICENSE)
 - Transmit any viruses or malicious code
 - Attempt to gain unauthorized access to any portion or feature
 
 ### 4. Intellectual Property
-All content in Color Blast, including text, graphics, logos, and software, is the property of Color Blast and protected by copyright laws.
+Color Blast is by Bassam Zafar. The source code in this repo is MIT-licensed (see LICENSE); that licence governs use of the code.
 
 ### 5. Disclaimer of Warranties
 Color Blast is provided "as is" without warranty of any kind, either express or implied.
@@ -35,7 +36,7 @@ We reserve the right to modify these terms at any time. Your continued use of Co
 These terms shall be governed by and construed in accordance with applicable laws.
 
 ### 10. Contact
-For questions about these Terms, please contact us at: support@colorblast.com
+For questions about these Terms, please contact us at: bassamzafar802@gmail.com
 
 ---
 **Thank you for playing Color Blast!**

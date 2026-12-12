@@ -1,5 +1,7 @@
 # Privacy Policy for Color Blast
 
+> Status: portfolio/prototype game, not published on Google Play Store. This policy describes the prototype code in this repo.
+
 ## Last Updated: January 17, 2026
 
 ### 1. Overview
@@ -7,17 +9,14 @@ Color Blast ("we", "our", or "us") is committed to protecting your privacy. This
 
 ### 2. Information We Collect
 - **Game Progress**: We store your score and game progress locally on your device
-- **Analytics**: We may collect anonymous gameplay statistics to improve the game
-- **Device Information**: Basic device information for compatibility purposes
+- **Analytics**: None. The prototype has no analytics, ads, or tracking, and makes no network calls
+- **Device Information**: None collected or sent anywhere
 
 ### 3. How We Use Information
-- To provide and maintain the game
-- To improve game performance and user experience
-- To send you technical notices and updates
-- To detect and prevent fraud
+- Local game progress stays on your device and is not transmitted
 
 ### 4. Data Security
-We implement appropriate technical and organizational measures to protect your personal information against unauthorized access, alteration, disclosure, or destruction.
+Because the prototype collects and transmits no personal information, there is no server-side data to protect. Local progress is only as secure as your device.
 
 ### 5. Children's Privacy
 Color Blast does not knowingly collect personal information from children under 13. If we become aware that a child under 13 has provided us with personal information, we will delete it immediately.
@@ -26,7 +25,7 @@ Color Blast does not knowingly collect personal information from children under 
 We may update this Privacy Policy from time to time. We will notify you of any changes by updating the "Last Updated" date of this Privacy Policy.
 
 ### 7. Contact Us
-If you have questions about this Privacy Policy, please contact us at: support@colorblast.com
+If you have questions about this Privacy Policy, please contact us at: bassamzafar802@gmail.com
 
 ---
 This app does not require internet connectivity and stores all data locally on your device.

@@ -52,7 +52,7 @@ package.domain = com.colorblast # Domain (reverse)
 version = 1.0.0                 # Version number
 
 [app:android]
-android.permissions = INTERNET   # Permissions needed
+# No android.permissions needed: the prototype is offline
 android.api = 31                # Target API
 android.minapi = 21             # Minimum API (Android 5.0)
 ```
@@ -209,7 +209,7 @@ Result: `com.yourcompany.yourapp`
 ### Add Permissions
 ```ini
 # Common permissions:
-android.permissions = INTERNET
+# No android.permissions needed: the prototype is offline
 android.permissions = CAMERA
 android.permissions = VIBRATE
 ```

@@ -198,7 +198,7 @@ Everyone (3+)
 Free
 
 ### Permissions
-Minimal (Camera and Internet optional)
+None requested in buildozer.spec (offline prototype)
 
 ---
 
