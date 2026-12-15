@@ -18,6 +18,7 @@ from kivy.uix.popup import Popup
 from kivy.uix.image import Image
 import random
 from enum import Enum
+from game_logic import color_rgba, match_points
 
 # Configure window
 Window.size = (540, 960)
@@ -47,16 +48,8 @@ class ColorBlock(Widget):
         
     def set_color(self, color_value):
         """Set block color based on value"""
-        colors = {
-            0: [1, 0.2, 0.2, 1],      # Red
-            1: [0.2, 0.7, 1, 1],      # Blue
-            2: [0.2, 1, 0.4, 1],      # Green
-            3: [1, 1, 0.2, 1],        # Yellow
-            4: [1, 0.6, 0.2, 1],      # Orange
-            5: [1, 0.2, 0.8, 1],      # Purple
-        }
         self.color_value = color_value
-        self.color = colors.get(color_value, [1, 1, 1, 1])
+        self.color = color_rgba(color_value)
         
     def update_canvas(self, *args):
         """Update canvas drawing"""
@@ -115,7 +108,7 @@ class GameBoard(GridLayout):
         # Check if all selected blocks have same color
         first_color = selected[0].color_value
         if all(b.color_value == first_color for b in selected):
-            points = len(selected) * 10
+            points = match_points([b.color_value for b in selected])
             self.score += points
             
             # Remove matched blocks
